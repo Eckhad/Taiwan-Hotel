@@ -82,7 +82,7 @@
   function loadDict(lang, done) {
     if (DICTS[lang]) { done(); return; }
     var s = document.createElement("script");
-    s.src = "/i18n." + lang + ".js";
+    s.src = "/i18n." + lang + ".js?v=20261208";
     s.onload = done;
     s.onerror = done;
     document.head.appendChild(s);
