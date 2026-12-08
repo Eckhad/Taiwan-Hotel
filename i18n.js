@@ -201,7 +201,7 @@ window.TH_I18N = {
   btn_whatsapp_reception: { en: "WhatsApp Reception", sw: "Tuma WhatsApp Mapokezi" },
 
   // ---- Rooms page ----
-  rooms_lede: { en: "Five room types, each finished to the same standard — en-suite bathroom, instant hot water, flat-screen TV and free Wi-Fi throughout. Take the tour below.", sw: "Aina tano za vyumba, kila kimoja kikiwa na kiwango kilekile — bafu la ndani, maji ya moto ya papo hapo, TV bapa na Wi-Fi bure kote. Angalia ziara hapa chini." },
+  rooms_lede: { en: "Six room types, each finished to the same standard — en-suite bathroom, instant hot water, flat-screen TV and free Wi-Fi throughout. Take the tour below.", sw: "Aina sita za vyumba, kila kimoja kikiwa na kiwango kilekile — bafu la ndani, maji ya moto ya papo hapo, TV bapa na Wi-Fi bure kote. Angalia ziara hapa chini." },
   media_badge_tour: { en: "Room tour", sw: "Ziara ya Chumba" },
   btn_ask_whatsapp: { en: "Ask on WhatsApp", sw: "Uliza kwa WhatsApp" },
   tv_spec: { en: "Flat-screen TV", sw: "TV Bapa" },
@@ -246,6 +246,17 @@ window.TH_I18N = {
   double_rate_note: { en: "Our most requested room — worth confirming your dates early.", sw: "Chumba chetu kinachoombwa zaidi — inafaa kuthibitisha tarehe zako mapema." },
   double_figcaption: { en: "canopy four-poster bed, wardrobe and mirror.", sw: "kitanda cha nguzo nne, kabati na kioo." },
 
+  ddx_eyebrow: { en: "Room 06 · New · Jacuzzi", sw: "Chumba 06 · Kipya · Jacuzzi" },
+  ddx_p1: { en: "Our newest room, built around a private jacuzzi. A sculpted whirlpool tub with its own jets sits in a marble-tiled en-suite beside a separate rain shower — the kind of bathroom you plan an evening around. Back in the room, a double bed with a hardwood headboard and landscape artwork, layered curtains for a proper lie-in, and a red armchair by a full-length mirror.", sw: "Chumba chetu kipya zaidi, kilichojengwa kuzunguka jacuzzi ya kibinafsi. Beseni la whirlpool lenye jeti zake liko ndani ya bafu lenye vigae vya marumaru, kando ya bafu tofauti la mvua — aina ya bafu unalopanga jioni yako kulizunguka. Chumbani, kitanda kikubwa chenye kichwa cha mbao ngumu na mchoro wa mandhari, mapazia ya tabaka kwa kulala vizuri, na kiti chekundu karibu na kioo kirefu." },
+  ddx_p2: { en: "A wall-mounted flat-screen, a writing desk with chair, a kettle and tea tray with bottled water, and a wardrobe with a bathrobe ready keep it comfortable for a weekend away or a longer stay.", sw: "TV bapa ukutani, meza ya kuandika na kiti, birika na trei ya chai pamoja na maji ya chupa, na kabati lenye kanzu ya kuogea tayari vinakifanya kiwe cha starehe kwa wikendi ya kupumzika au ukaaji wa muda mrefu." },
+  ddx_spec1: { en: "Private jacuzzi · whirlpool jets", sw: "Jacuzzi ya kibinafsi · jeti za whirlpool" },
+  ddx_spec2: { en: "Double bed · hardwood headboard", sw: "Kitanda kikubwa · kichwa cha mbao ngumu" },
+  ddx_spec3: { en: "Separate rain shower & instant hot water", sw: "Bafu tofauti la mvua na maji ya moto ya papo hapo" },
+  ddx_spec4: { en: "Wardrobe with bathrobe", sw: "Kabati lenye kanzu ya kuogea" },
+  ddx_spec5: { en: "Armchair, writing desk & full-length mirror", sw: "Kiti laini, meza ya kuandika na kioo kirefu" },
+  ddx_rate_note: { en: "Ask us for today’s rate and availability.", sw: "Tuulize bei ya leo na upatikanaji." },
+  ddx_figcaption: { en: "private jacuzzi, double bed and armchair.", sw: "jacuzzi ya kibinafsi, kitanda kikubwa na kiti laini." },
+  home_ddx_p: { en: "New: a double room with its own private jacuzzi.", sw: "Mpya: chumba cha kitanda kikubwa chenye jacuzzi yake ya kibinafsi." },
   deluxe_eyebrow: { en: "Room 05 · Our Best", sw: "Chumba 05 · Bora Wetu" },
   deluxe_p1: { en: "Our flagship room, and the one we give to guests staying a while. A canopied double bed, a proper writing desk and chair for evening work, a tall wardrobe with robes and slippers laid out, and a wide flat-screen angled to the bed rather than the wall.", sw: "Chumba chetu bora zaidi, na kile tunachowapa wageni wanaokaa muda mrefu. Kitanda kikubwa chenye neti, meza sahihi ya kuandika na kiti kwa kazi ya jioni, kabati refu lenye kanzu za kuogea na slippers zikiwa tayari, na TV bapa pana ikielekea kitandani badala ya ukutani." },
   deluxe_p2: { en: "Details that quietly make the difference: full-length mirror, bedside water and tea service, premium linen, and priority late checkout when the day's schedule runs long.", sw: "Madetali yanayoleta tofauti kimya kimya: kioo kirefu, huduma ya maji na chai karibu na kitanda, mashuka bora, na kipaumbele cha kuondoka kuchelewa ratiba ya siku ikiendelea." },
