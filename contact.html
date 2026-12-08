@@ -29,9 +29,12 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.css"></noscript>
 <link rel="stylesheet" href="/datepicker-theme.css">
 <script type="application/ld+json">
 {
@@ -232,8 +235,8 @@
           <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span data-i18n="contact_hours_line">24/7 Reception &middot; Check-in 2:00 PM &middot; Check-out 11:00 AM</span></li>
           <li><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg><a href="https://www.instagram.com/newtaiwan_hotel" target="_blank" rel="noopener noreferrer">@newtaiwan_hotel</a></li>
         </ul>
-        <iframe class="map-embed" style="height:20rem" loading="lazy" title="Taiwan Hotel Mwanza location map"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3259.295890553526!2d32.9989375!3d-2.5425625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19ce7f6428f6e5bf%3A0xbd3bcd7eee35f5a0!2sTaiwan%20Hotel%20Mwanza!5e1!3m2!1sen!2stz!4v1782292313181!5m2!1sen!2stz"></iframe>
+        <iframe class="map-embed" style="height:20rem" title="Taiwan Hotel Mwanza location map"
+          data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3259.295890553526!2d32.9989375!3d-2.5425625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19ce7f6428f6e5bf%3A0xbd3bcd7eee35f5a0!2sTaiwan%20Hotel%20Mwanza!5e1!3m2!1sen!2stz!4v1782292313181!5m2!1sen!2stz"></iframe>
         <div style="display:flex;gap:0.75rem;margin-top:1rem;flex-wrap:wrap">
           <a class="btn btn-outline-navy" href="https://www.google.com/maps/dir/?api=1&destination=-2.5425625,32.9989375" target="_blank" rel="noopener" data-i18n="footer_directions">Get Directions</a>
           <a class="btn btn-outline-navy" href="https://www.google.com/maps/place/?q=place_id:0x19ce7f6428f6e5bf:0xbd3bcd7eee35f5a0" target="_blank" rel="noopener" data-i18n="footer_gbp">View on Google</a>

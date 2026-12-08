@@ -2,6 +2,18 @@
 (function () {
   "use strict";
 
+  /* ---------- Lazy-load map iframes when near the viewport ---------- */
+  var mapFrames = document.querySelectorAll("iframe[data-src]");
+  function loadFrame(f) { if (f.dataset.src) { f.src = f.dataset.src; f.removeAttribute("data-src"); } }
+  if (mapFrames.length) {
+    if ("IntersectionObserver" in window) {
+      var mapIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { loadFrame(e.target); mapIo.unobserve(e.target); } });
+      }, { rootMargin: "300px" });
+      mapFrames.forEach(function (f) { mapIo.observe(f); });
+    } else { mapFrames.forEach(loadFrame); }
+  }
+
   /* ---------- Mobile nav ---------- */
   var toggle = document.querySelector(".nav-toggle");
   var panel = document.querySelector(".mobile-panel");
