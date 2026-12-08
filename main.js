@@ -69,40 +69,58 @@
     onScroll();
   }
 
-  /* ---------- EN / SW language toggle ---------- */
-  var DICT = window.TH_I18N || {};
+  /* ---------- EN / SW language toggle ----------
+     Pages ship with English text already in the HTML, so English visitors download no
+     dictionary. Kiswahili strings load on demand from /i18n.sw.js (and /i18n.en.js is
+     fetched only if a visitor switches back to English after viewing Kiswahili). */
+  var DICTS = (window.TH_DICT = window.TH_DICT || {});
   var STORAGE_KEY = "th_lang";
+  var EN_LABELS = { lang_switch_to_sw: "Switch to Swahili", lang_switch_to_en: "Switch to English" };
+  var swapped = false;   // true once the page text has been replaced from a dictionary
+  var requested = null;  // latest language asked for, so a slow download cannot overwrite a newer choice
+
+  function loadDict(lang, done) {
+    if (DICTS[lang]) { done(); return; }
+    var s = document.createElement("script");
+    s.src = "/i18n." + lang + ".js";
+    s.onload = done;
+    s.onerror = done;
+    document.head.appendChild(s);
+  }
 
   function applyLang(lang) {
+    requested = lang;
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+    if (lang === "en" && !swapped) { paintLang(lang); return; }
+    loadDict(lang, function () { if (requested === lang) paintLang(lang); });
+  }
+
+  function paintLang(lang) {
+    var dict = DICTS[lang] || {};
+    if (DICTS[lang]) swapped = true;
     document.documentElement.setAttribute("lang", lang === "sw" ? "sw" : "en");
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      var key = el.getAttribute("data-i18n");
-      var entry = DICT[key];
-      if (entry && entry[lang]) {
-        el.textContent = entry[lang];
-      }
+      var text = dict[el.getAttribute("data-i18n")];
+      if (text) el.textContent = text;
     });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
-      var key = el.getAttribute("data-i18n-placeholder");
-      var entry = DICT[key];
-      if (entry && entry[lang]) el.setAttribute("placeholder", entry[lang]);
+      var text = dict[el.getAttribute("data-i18n-placeholder")];
+      if (text) el.setAttribute("placeholder", text);
     });
     document.querySelectorAll("[data-i18n-label]").forEach(function (el) {
-      var key = el.getAttribute("data-i18n-label");
-      var entry = DICT[key];
-      if (entry && entry[lang]) el.setAttribute("label", entry[lang]);
+      var text = dict[el.getAttribute("data-i18n-label")];
+      if (text) el.setAttribute("label", text);
     });
     document.querySelectorAll(".lang-toggle").forEach(function (btn) {
       var nextLang = lang === "en" ? "sw" : "en";
       var labelKey = nextLang === "sw" ? "lang_switch_to_sw" : "lang_switch_to_en";
-      var labelEntry = DICT[labelKey];
+      var label = dict[labelKey] || (lang === "en" ? EN_LABELS[labelKey] : "") || "Change language";
       btn.textContent = nextLang.toUpperCase();
-      btn.setAttribute("aria-label", labelEntry && labelEntry[lang] ? labelEntry[lang] : "Change language");
-      btn.setAttribute("title", labelEntry && labelEntry[lang] ? labelEntry[lang] : "Change language");
+      btn.setAttribute("aria-label", label);
+      btn.setAttribute("title", label);
       btn.setAttribute("aria-pressed", lang === "sw" ? "true" : "false");
       btn.setAttribute("data-current", lang);
     });
-    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
   }
 
   function currentLang() {
