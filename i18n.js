@@ -320,6 +320,7 @@ window.TH_I18N = {
   btn_view_amenities: { en: "View All Amenities", sw: "Angalia Huduma Zote" },
 
   home_deluxe_p: { en: "Canopy bed, writing desk, robes and wardrobe — our flagship room.", sw: "Kitanda cha neti, meza ya kuandika, kanzu za kuogea na kabati — chumba chetu bora." },
+  badge_new: { en: "New", sw: "Mpya" },
   btn_watch_tour: { en: "Watch the room tour", sw: "Angalia ziara ya chumba" },
   home_double_p: { en: "A four-poster double under lace netting — our most booked room.", sw: "Kitanda kikubwa cha nguzo nne chini ya neti ya lace — chumba kinachohifadhiwa zaidi." },
   home_twin_p: { en: "Canopy bed, mirrored wall and a freestanding-tub en-suite.", sw: "Kitanda cha neti, ukuta wa kioo na bafu lenye beseni huru." },
